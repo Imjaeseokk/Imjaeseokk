@@ -1,15 +1,16 @@
 ## Nice 2 meet U :)
 
 Welcome to my [blog](https://imjaeseokk.github.io/)🖋
-- 🌱 I’m currently learning Computer Vision and Machine Learning 
+- 🌱 I’m currently learning Machine Learning Operations.
 
 
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=jaeseokk)](https://solved.ac/profile/jaeseokk)
 
 ## Career
+**Samsung Electronics Device Solution - Flash Process Architecture Team Data Analysis Project (May 2026 - Present)**
 
-**Samsung Electronics Device Solution - Memory Chemical Vapor Deposition Technology Team (April 2018 - present)**
+Samsung Electronics Device Solution - Memory Chemical Vapor Deposition Technology Team (April 2018 - May 2026)
 
 KEPCO - Transmission and Substation Team (July 2017 - August 2017)
 
