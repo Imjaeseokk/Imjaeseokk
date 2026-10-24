@@ -109,6 +109,10 @@ Samsung Electronics - Seoul National University R&D Center
 - Introduction to Hardware and Operating Systems – IBM [view certificate](https://www.coursera.org/account/accomplishments/certificate/6A1GV34DN1L8)
 - Mathematics for Machine Learning: Linear Algebra – Imperial College London [view certificate](https://www.coursera.org/account/accomplishments/specialization/certificate/UZKXICFHS5JF)
 
+### Chess
+
+[![Chess Rating](http://124.52.49.117/chess-badge/api/badge/jaeseokk963.svg?mode=rapid&style=card&theme=dark)](https://www.chess.com/member/jaeseokk963)
+
 <!--
 **Imjaeseokk/Imjaeseokk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
