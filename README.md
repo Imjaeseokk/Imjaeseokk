@@ -72,6 +72,7 @@ Research project in **AI Expert** coursework at Samsung Electronics - Seoul Nati
 - 📝 **Web-based study platform** for electronics and communication theory, featuring practice questions, mock exams, and learning analytics.
 - 🤖 **Gemini-powered AI tutor** that reviews written solutions and provides feedback on concepts, reasoning, formulas, and calculations.
 - 🏠 Self-hosted with **React, FastAPI, SQLite, and Docker Compose**, with learning progress synchronized across devices.
+- 🌐 [Live Service](https://jaeseokk-desktop.tenrec-altair.ts.net/) · PIN required
 
 
 
