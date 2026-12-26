@@ -2,7 +2,7 @@
 
 Welcome to my [blog](https://imjaeseokk.github.io/)🖋
 
-- 🌱 I’m currently learning Machine Learning Operations.
+🌱 I’m currently learning Machine Learning Operations.
 
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=jaeseokk)](https://solved.ac/profile/jaeseokk)
 
@@ -65,6 +65,15 @@ Research project in **AI Expert** coursework at Samsung Electronics - Seoul Nati
 - ⚡ **Monitoring system for plasma** in the CVD process using CV, including image classification and image-based multivariable regression.
 - 🔒 **Details not disclosed.** Part of an internal training coursework assignment and cannot be disclosed due to confidentiality.
 - 📁[Repository](https://github.com/Imjaeseokk/ai-expert)
+
+## Service
+### CBT for Grade-IX Civil Service Exam Subjects
+
+- 📝 **Web-based study platform** for electronics and communication theory, featuring practice questions, mock exams, and learning analytics.
+- 🤖 **Gemini-powered AI tutor** that reviews written solutions and provides feedback on concepts, reasoning, formulas, and calculations.
+- 🏠 Self-hosted with **React, FastAPI, SQLite, and Docker Compose**, with learning progress synchronized across devices.
+
+
 
 ## Tech Stack
 ### Programming Languages
